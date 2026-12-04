@@ -26,7 +26,7 @@ def load_data():
     tomorrow = (date.today() + timedelta(days=1)).isoformat()
     changed = False
     for trip in data["trips"]:
-                if trip["date"] == "tomorrow" or (trip["trip_id"] in (1, 2, 3) and trip["date"] <= today):
+        if trip["date"] == "tomorrow" or (trip["trip_id"] in (1, 2, 3) and trip["date"] <= today):
             booked = [s for s in trip["route"] if s.get("passenger_id") not in (None, 150)]
             for stop in booked:
                 trip["route"].remove(stop)
