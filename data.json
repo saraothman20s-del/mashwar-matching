@@ -1,0 +1,173 @@
+{
+  "universities": {
+    "Al Shorouk Academy": [
+      30.1196315,
+      31.6066008
+    ],
+    "Another University": [
+      30.118,
+      31.612
+    ]
+  },
+  "places": {
+    "Point A": [
+      30.125,
+      31.612
+    ],
+    "Point B": [
+      30.128,
+      31.616
+    ],
+    "Point C": [
+      30.136,
+      31.625
+    ],
+    "Point D": [
+      30.105,
+      31.6
+    ],
+    "Far Point": [
+      30.17,
+      31.7
+    ]
+  },
+  "trips": [
+    {
+      "trip_id": 1,
+      "driver_id": 201,
+      "university": "Al Shorouk Academy",
+      "date": "2026-12-04",
+      "start_time": "07:30",
+      "arrival_time": "08:00",
+      "available_seats": 2,
+      "route": [
+        {
+          "point": [
+            30.136,
+            31.625
+          ]
+        },
+        {
+          "point": [
+            30.128,
+            31.616
+          ]
+        },
+        {
+          "point": [
+            30.1196315,
+            31.6066008
+          ]
+        }
+      ]
+    },
+    {
+      "trip_id": 2,
+      "driver_id": 202,
+      "university": "Al Shorouk Academy",
+      "date": "2026-12-04",
+      "start_time": "07:25",
+      "arrival_time": "08:00",
+      "available_seats": 1,
+      "route": [
+        {
+          "point": [
+            30.102,
+            31.595
+          ]
+        },
+        {
+          "point": [
+            30.108,
+            31.6
+          ],
+          "passenger_id": 150,
+          "ready_time": "07:30",
+          "arrival_time": "08:00",
+          "seats": 1
+        },
+        {
+          "point": [
+            30.113,
+            31.603
+          ]
+        },
+        {
+          "point": [
+            30.1196315,
+            31.6066008
+          ]
+        }
+      ]
+    },
+    {
+      "trip_id": 3,
+      "driver_id": 203,
+      "university": "Another University",
+      "date": "2026-12-04",
+      "start_time": "07:30",
+      "arrival_time": "08:30",
+      "available_seats": 3,
+      "route": [
+        {
+          "point": [
+            30.13,
+            31.63
+          ]
+        },
+        {
+          "point": [
+            30.118,
+            31.612
+          ]
+        }
+      ]
+    },
+    {
+      "trip_id": 4,
+      "driver_id": 204,
+      "university": "Al Shorouk Academy",
+      "date": "2026-12-04",
+      "start_time": "07:30",
+      "arrival_time": "08:15",
+      "available_seats": 3,
+      "route": [
+        {
+          "point": [
+            30.125,
+            31.612
+          ]
+        },
+        {
+          "point": [
+            30.1196315,
+            31.6066008
+          ]
+        }
+      ]
+    },
+    {
+      "trip_id": 5,
+      "driver_id": 204,
+      "university": "Al Shorouk Academy",
+      "date": "2026-12-05",
+      "start_time": "07:30",
+      "arrival_time": "08:15",
+      "available_seats": 3,
+      "route": [
+        {
+          "point": [
+            30.125,
+            31.612
+          ]
+        },
+        {
+          "point": [
+            30.1196315,
+            31.6066008
+          ]
+        }
+      ]
+    }
+  ]
+}
