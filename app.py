@@ -22,10 +22,15 @@ DATA_FILE = Path(__file__).with_name("data.json")
 
 def load_data():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+    today = date.today().isoformat()
     tomorrow = (date.today() + timedelta(days=1)).isoformat()
     changed = False
     for trip in data["trips"]:
-        if trip["date"] == "tomorrow":
+        if trip["trip_id"] in (1, 2, 3) and (trip["date"] == "tomorrow" or trip["date"] <= today):
+            booked = [s for s in trip["route"] if s.get("passenger_id") not in (None, 150)]
+            for stop in booked:
+                trip["route"].remove(stop)
+                trip["available_seats"] += stop["seats"]
             trip["date"] = tomorrow
             changed = True
     if changed:
