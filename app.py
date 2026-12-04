@@ -1,3 +1,9 @@
+import os
+import time as clock
+
+if hasattr(clock, "tzset"):
+    os.environ["TZ"] = "Africa/Cairo"
+    clock.tzset()
 import json
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
