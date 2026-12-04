@@ -4,6 +4,8 @@ import time as clock
 if hasattr(clock, "tzset"):
     os.environ["TZ"] = "Africa/Cairo"
     clock.tzset()
+    def bookings_tab(data):
+            st.caption(f"App time: {datetime.now():%Y-%m-%d %H:%M}")
 import json
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
