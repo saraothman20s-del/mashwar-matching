@@ -1,3 +1,9 @@
+import os
+import time as clock
+
+if hasattr(clock, "tzset"):
+    os.environ["TZ"] = "Africa/Cairo"
+    clock.tzset()
 {
   "universities": {
     "Al Shorouk Academy": [
