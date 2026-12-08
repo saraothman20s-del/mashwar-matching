@@ -74,7 +74,7 @@ def pick_location(label, places, key):
         name = st.selectbox("Place", list(places), key=f"{key}_place")
         return places[name]
     saved = st.session_state.get(f"{key}_point")
-     area = folium.Map(location=saved or [30.1196, 31.6066], zoom_start=14)
+    area = folium.Map(location=saved or [30.1196, 31.6066], zoom_start=14)
     marker = folium.FeatureGroup(name="selected")
     if saved:
         folium.Marker(saved).add_to(marker)
